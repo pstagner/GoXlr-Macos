@@ -10,6 +10,8 @@
 		7003C3E729F0988900B20817 /* VolumesSlidersMixerElements.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7003C3E629F0988900B20817 /* VolumesSlidersMixerElements.swift */; };
 		7003C3E929F098FA00B20817 /* FadersMixerElements.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7003C3E829F098FA00B20817 /* FadersMixerElements.swift */; };
 		7005D8CB2A37C3350046224C /* Dict+Codable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7005D8CA2A37C3350046224C /* Dict+Codable.swift */; };
+		70A1B0022F1A000100A1B001 /* USBDeviceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A1B0012F1A000100A1B001 /* USBDeviceMonitor.swift */; };
+		70A1B0042F1A000100A1B002 /* DeviceDisconnectHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70A1B0032F1A000100A1B002 /* DeviceDisconnectHandler.swift */; };
 		700C29FC29EDE55E00BC0AE8 /* NavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700C29FB29EDE55E00BC0AE8 /* NavigationView.swift */; };
 		700C29FE29EDEA9300BC0AE8 /* SettingsScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700C29FD29EDEA9200BC0AE8 /* SettingsScene.swift */; };
 		700C2A0029EDEC6100BC0AE8 /* View+HideTitlebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700C29FF29EDEC6100BC0AE8 /* View+HideTitlebar.swift */; };
@@ -144,6 +146,8 @@
 		7003C3E629F0988900B20817 /* VolumesSlidersMixerElements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumesSlidersMixerElements.swift; sourceTree = "<group>"; };
 		7003C3E829F098FA00B20817 /* FadersMixerElements.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FadersMixerElements.swift; sourceTree = "<group>"; };
 		7005D8CA2A37C3350046224C /* Dict+Codable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Dict+Codable.swift"; sourceTree = "<group>"; };
+		70A1B0012F1A000100A1B001 /* USBDeviceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USBDeviceMonitor.swift; sourceTree = "<group>"; };
+		70A1B0032F1A000100A1B002 /* DeviceDisconnectHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDisconnectHandler.swift; sourceTree = "<group>"; };
 		700C29FB29EDE55E00BC0AE8 /* NavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationView.swift; sourceTree = "<group>"; };
 		700C29FD29EDEA9200BC0AE8 /* SettingsScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScene.swift; sourceTree = "<group>"; };
 		700C29FF29EDEC6100BC0AE8 /* View+HideTitlebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+HideTitlebar.swift"; sourceTree = "<group>"; };
@@ -419,6 +423,8 @@
 		709EB1B829ED86A50095FC64 /* Utils */ = {
 			isa = PBXGroup;
 			children = (
+				70A1B0032F1A000100A1B002 /* DeviceDisconnectHandler.swift */,
+				70A1B0012F1A000100A1B001 /* USBDeviceMonitor.swift */,
 				7066D05429F1EA0E00619AC2 /* Parsers */,
 				700C29FF29EDEC6100BC0AE8 /* View+HideTitlebar.swift */,
 				700C9DFD29EECD1100EE867A /* Binding+Unwrap.swift */,
@@ -831,6 +837,8 @@
 				705A2A3F29F333290096BDA6 /* CompressorMicModule.swift in Sources */,
 				70600A7F2A45DF1D001E0EFD /* SubmixesView.swift in Sources */,
 				7005D8CB2A37C3350046224C /* Dict+Codable.swift in Sources */,
+				70A1B0022F1A000100A1B001 /* USBDeviceMonitor.swift in Sources */,
+				70A1B0042F1A000100A1B002 /* DeviceDisconnectHandler.swift in Sources */,
 				70F5CDEF29F5691500558722 /* HomeView.swift in Sources */,
 				70922C9629F490110084BD3D /* MegaphoneFXModule.swift in Sources */,
 				703D3B732A3B6EF800D92206 /* ButtonPressBehaviours.swift in Sources */,
@@ -1128,9 +1136,9 @@
 		};
 		70D9C2682A38B69E0086E975 /* XCRemoteSwiftPackageReference "GoXlrKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/AdelaideSky/GoXlrKit";
+			repositoryURL = "https://github.com/pstagner/GoXlrKit";
 			requirement = {
-				branch = main;
+				branch = fix/usb-disconnect-cleanup;
 				kind = branch;
 			};
 		};

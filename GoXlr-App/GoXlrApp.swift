@@ -107,7 +107,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         NSWorkspace.shared.notificationCenter.addObserver(self, selector: #selector(systemDidWake(_:)), name: NSWorkspace.screensDidWakeNotification, object: nil)
         
         GoXlr.shared.observationStore = AppSettings.shared.$observationStore
+        DeviceDisconnectHandler.register()
         GoXlr.shared.startObserving()
+        USBDeviceMonitor.shared.start()
     }
     
     @objc func systemWillSleep(_ notification: Notification) {
@@ -122,6 +124,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }
     }
     func applicationWillTerminate(_ notification: Notification) {
+        USBDeviceMonitor.shared.stop()
         for command in AppSettings.shared.shutdownCommands {
             GoXlr.shared.command(command)
         }
